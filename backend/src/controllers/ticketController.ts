@@ -16,18 +16,18 @@ export const createTicket = asyncHandler(async (req, res) => {
 
 export const getTicket = asyncHandler(async (req, res) => {
   const user = requireUser(req);
-  const ticket = await services.tickets.getById(user.id, req.params.id);
+  const ticket = await services.tickets.getById(user.id, String(req.params.id));
   res.json({ data: ticket });
 });
 
 export const updateTicket = asyncHandler(async (req, res) => {
   const user = requireUser(req);
-  const ticket = await services.tickets.update(user.id, req.params.id, req.body);
+  const ticket = await services.tickets.update(user.id, String(req.params.id), req.body);
   res.json({ data: ticket });
 });
 
 export const deleteTicket = asyncHandler(async (req, res) => {
   const user = requireUser(req);
-  await services.tickets.delete(user.id, req.params.id);
+  await services.tickets.delete(user.id, String(req.params.id));
   res.status(204).send();
 });

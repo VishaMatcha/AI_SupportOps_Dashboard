@@ -9,7 +9,7 @@ export interface AuthTokenPayload {
 
 export const signAuthToken = (payload: AuthTokenPayload) =>
   jwt.sign(payload, env.JWT_SECRET, {
-    expiresIn: env.JWT_EXPIRES_IN
+    expiresIn: env.JWT_EXPIRES_IN as jwt.SignOptions["expiresIn"]
   });
 
 export const verifyAuthToken = (token: string) =>

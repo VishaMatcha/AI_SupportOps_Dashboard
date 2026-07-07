@@ -17,7 +17,7 @@ export const parseDocumentText = (file: Express.Multer.File) => {
     );
   }
 
-  const text = file.buffer.toString("utf8").replace(/\u0000/g, "").trim();
+  const text = file.buffer.toString("utf8").split("\u0000").join("").trim();
 
   if (!text) {
     throw new AppError(400, "Uploaded file did not contain readable text.", "EMPTY_DOCUMENT");

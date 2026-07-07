@@ -17,7 +17,7 @@ export const authenticate: RequestHandler = (req, _res, next) => {
       name: payload.name
     };
     return next();
-  } catch (_error) {
+  } catch {
     return next(new AppError(401, "Authentication token is invalid or expired.", "UNAUTHORIZED"));
   }
 };
