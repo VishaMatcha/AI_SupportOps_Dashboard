@@ -1,9 +1,9 @@
-import { PrismaClient, TicketPriority, TicketStatus } from "@prisma/client";
+import { TicketPriority, TicketStatus } from "@prisma/client";
+import { prisma } from "../src/config/prisma";
 import { MockEmbeddingProvider } from "../src/services/ai/mockEmbeddingProvider";
 import { chunkText } from "../src/utils/chunkText";
 import { hashPassword } from "../src/utils/password";
 
-const prisma = new PrismaClient();
 const embeddingProvider = new MockEmbeddingProvider();
 
 const seed = async () => {

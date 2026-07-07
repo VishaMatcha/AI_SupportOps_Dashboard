@@ -53,7 +53,7 @@ npm run dev:backend
 npm run dev:frontend
 ```
 
-The frontend runs at `http://localhost:3000`. The API runs at `http://localhost:4000`.
+The frontend runs at `http://localhost:3000`. The API runs at `http://localhost:4000`. Docker publishes Postgres on host port `55432` to avoid collisions with a local Postgres install on `5432`.
 
 Seeded demo account:
 
