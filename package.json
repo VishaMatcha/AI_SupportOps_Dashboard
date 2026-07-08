@@ -15,6 +15,7 @@
     "lint": "npm run lint -w backend && npm run lint -w frontend",
     "format": "npm run format -w backend && npm run format -w frontend",
     "test": "npm run test -w backend",
+    "screenshots": "node scripts/capture-readme-screenshots.mjs",
     "db:up": "docker compose up -d postgres",
     "db:down": "docker compose down",
     "db:migrate": "npm run prisma:migrate -w backend",

@@ -2,6 +2,28 @@
 
 A full-stack interview portfolio project for support operations teams. Users can manage support tickets, upload internal text documents, and ask grounded AI questions through a RAG workflow.
 
+## Screenshots
+
+### Login
+
+![Login screen](docs/screenshots/login.png)
+
+### Dashboard
+
+![Dashboard screen](docs/screenshots/dashboard.png)
+
+### Tickets
+
+![Tickets screen](docs/screenshots/tickets.png)
+
+### Upload
+
+![Upload screen](docs/screenshots/upload.png)
+
+### Ask AI
+
+![Ask AI screen](docs/screenshots/ask-ai.png)
+
 ## Stack
 
 - Frontend: Next.js, React, TypeScript, Tailwind CSS
@@ -128,6 +150,7 @@ npm run dev:frontend
 npm run lint
 npm run test
 npm run build
+npm run screenshots
 npm run db:up
 npm run db:down
 ```
